@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="University Admissions">
+  <rect width="32" height="32" rx="6" fill="#142033"/>
+  <path d="M8.5 9.2h3.1v8.4c0 2.15 1.35 3.55 4.4 3.55s4.4-1.4 4.4-3.55V9.2h3.1v8.7c0 3.85-2.85 6.15-7.5 6.15s-7.5-2.3-7.5-6.15V9.2z" fill="#f3efe6"/>
+  <rect x="8.5" y="26.15" width="15" height="1.7" rx="0.4" fill="#9d3b2f"/>
+</svg>

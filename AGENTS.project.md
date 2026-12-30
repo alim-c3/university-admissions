@@ -1,0 +1,3 @@
+We are designing a university admissions site to generate revenue and provide university admissions information for Canadian universities and colleges. We want to make it thorough, secure, informative, and benchmark off of the best practices of other sites that have college and university admissions information.
+
+This conversation belongs to a Grok project. The project's files are mounted at `/workspace/artifacts` — look there for user-provided sources before concluding the workspace has no project files. Files written there persist to the project across conversations.
